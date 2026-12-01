@@ -1,0 +1,5 @@
+n=1: 3 Lagrangians; one-kernel law and pair law (2) exact for all h, k, l (8 cells)
+n=2: 15 Lagrangians; one-kernel law and pair law (2) exact for all h, k, l (27 cells)
+n=3: 135 Lagrangians; one-kernel law and pair law (2) exact for all h, k, l (64 cells)
+n=4: 2295 Lagrangians; one-kernel law and pair law (2) exact for all h, k, l (125 cells)
+n=5: 75735 Lagrangians; one-kernel law and pair law (2) exact for all h, k, l (216 cells)

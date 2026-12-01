@@ -1,0 +1,7 @@
+name = "vertexminor"
+version = "0.1.0"
+defaultTargets = ["VertexMinor"]
+
+[[lean_lib]]
+name = "VertexMinor"
+roots = ["VertexMinor"]

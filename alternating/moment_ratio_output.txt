@@ -1,0 +1,13 @@
+D = 1.452354
+pauli n=  30 r=  9.265 j=  9  k=8: lam=4.334e+03 lam/(D2^Delta)=0.9961 E[Y(Y-1)]/lam^2=1.2427  k=9: lam=8.482e+00 lam/(D2^Delta)=0.9980 E[Y(Y-1)]/lam^2=5.2653  k=10: lam=8.292e-03 lam/(D2^Delta)=0.9990 E[Y(Y-1)]/lam^2=703.0697
+pauli n=  60 r= 13.300 j= 13  k=12: lam=2.037e+05 lam/(D2^Delta)=0.9998 E[Y(Y-1)]/lam^2=1.0003  k=13: lam=2.486e+01 lam/(D2^Delta)=0.9999 E[Y(Y-1)]/lam^2=1.0813  k=14: lam=1.518e-03 lam/(D2^Delta)=0.9999 E[Y(Y-1)]/lam^2=528.3923
+pauli n= 120 r= 19.010 j= 19  k=18: lam=8.720e+05 lam/(D2^Delta)=1.0000 E[Y(Y-1)]/lam^2=1.0000  k=19: lam=1.663e+00 lam/(D2^Delta)=1.0000 E[Y(Y-1)]/lam^2=1.0506  k=20: lam=1.586e-06 lam/(D2^Delta)=1.0000 E[Y(Y-1)]/lam^2=26167.9440
+pauli n= 240 r= 27.087 j= 27  k=26: lam=1.022e+09 lam/(D2^Delta)=1.0000 E[Y(Y-1)]/lam^2=1.0000  k=27: lam=7.618e+00 lam/(D2^Delta)=1.0000 E[Y(Y-1)]/lam^2=1.0002  k=28: lam=2.838e-08 lam/(D2^Delta)=1.0000 E[Y(Y-1)]/lam^2=22626.0521
+sym   n=  30 r=  7.262 j=  7  k=6: lam=7.320e+02 lam/(D2^Delta)=0.9845 E[Y(Y-1)]/lam^2=1.4868  k=7: lam=5.764e+00 lam/(D2^Delta)=0.9922 E[Y(Y-1)]/lam^2=6.6576  k=8: lam=2.260e-02 lam/(D2^Delta)=0.9961 E[Y(Y-1)]/lam^2=267.4411
+sym   n=  60 r= 10.466 j= 10  k=9: lam=4.750e+04 lam/(D2^Delta)=0.9980 E[Y(Y-1)]/lam^2=1.0053  k=10: lam=4.643e+01 lam/(D2^Delta)=0.9990 E[Y(Y-1)]/lam^2=1.1658  k=11: lam=2.268e-02 lam/(D2^Delta)=0.9995 E[Y(Y-1)]/lam^2=90.2327
+sym   n= 120 r= 15.000 j= 15  k=14: lam=4.759e+04 lam/(D2^Delta)=0.9999 E[Y(Y-1)]/lam^2=1.0000  k=15: lam=1.452e+00 lam/(D2^Delta)=1.0000 E[Y(Y-1)]/lam^2=1.2516  k=16: lam=2.216e-05 lam/(D2^Delta)=1.0000 E[Y(Y-1)]/lam^2=7815.6372
+sym   n= 240 r= 21.415 j= 21  k=20: lam=1.559e+09 lam/(D2^Delta)=1.0000 E[Y(Y-1)]/lam^2=1.0000  k=21: lam=7.436e+02 lam/(D2^Delta)=1.0000 E[Y(Y-1)]/lam^2=1.0000  k=22: lam=1.773e-04 lam/(D2^Delta)=1.0000 E[Y(Y-1)]/lam^2=59.2061
+alt   n=  30 r=  8.132 j=  8  k=7: lam=3.689e+02 lam/(D2^Delta)=0.9922 E[Y(Y-1)]/lam^2=1.7120  k=8: lam=2.893e+00 lam/(D2^Delta)=0.9961 E[Y(Y-1)]/lam^2=10.3373  k=9: lam=1.132e-02 lam/(D2^Delta)=0.9980 E[Y(Y-1)]/lam^2=488.3924
+alt   n=  60 r= 11.374 j= 11  k=10: lam=2.377e+04 lam/(D2^Delta)=0.9990 E[Y(Y-1)]/lam^2=1.0076  k=11: lam=2.323e+01 lam/(D2^Delta)=0.9995 E[Y(Y-1)]/lam^2=1.3044  k=12: lam=1.134e-02 lam/(D2^Delta)=0.9998 E[Y(Y-1)]/lam^2=174.7516
+alt   n= 120 r= 15.935 j= 16  k=15: lam=2.379e+04 lam/(D2^Delta)=1.0000 E[Y(Y-1)]/lam^2=1.0000  k=16: lam=7.262e-01 lam/(D2^Delta)=1.0000 E[Y(Y-1)]/lam^2=1.4995  k=17: lam=1.108e-05 lam/(D2^Delta)=1.0000 E[Y(Y-1)]/lam^2=15531.0116
+alt   n= 240 r= 22.369 j= 22  k=21: lam=7.797e+08 lam/(D2^Delta)=1.0000 E[Y(Y-1)]/lam^2=1.0000  k=22: lam=3.718e+02 lam/(D2^Delta)=1.0000 E[Y(Y-1)]/lam^2=1.0001  k=23: lam=8.864e-05 lam/(D2^Delta)=1.0000 E[Y(Y-1)]/lam^2=117.0856

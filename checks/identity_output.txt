@@ -1,0 +1,5 @@
+n=3: 5 labeled LC orbits; identity holds; distribution of a(G) {2: 7, 3: 1}; E a = 2.1250
+n=4: 18 labeled LC orbits; identity holds; distribution of a(G) {2: 36, 3: 27, 4: 1}; E a = 2.4531
+n=5: 93 labeled LC orbits; identity holds; distribution of a(G) {2: 132, 3: 810, 4: 81, 5: 1}; E a = 2.9521
+n=6: 760 labeled LC orbits; identity holds; distribution of a(G) {2: 132, 3: 24552, 4: 7870, 5: 213, 6: 1}; E a = 3.2492
+b_h recurrence and closed form match exact counts for h<=5

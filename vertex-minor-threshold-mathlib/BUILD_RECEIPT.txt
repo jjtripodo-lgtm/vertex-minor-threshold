@@ -1,0 +1,8 @@
+Date: 2026-12-01
+Lean: v4.31.0-rc1 (fd009949156901e6cf15b6d9bf1122294b8e697a)
+Command: lake build
+Result: Build completed successfully (1880 jobs).
+Command: lake env lean AxiomAudit.lean
+Result: 24 distinct declarations checked. Output in audit_output.txt.
+Axioms observed: propext, Classical.choice, Quot.sound.
+Mathlib: 0ed37c9258f123a2c76a2175596f75c2bd50f941, pinned dependency cache.

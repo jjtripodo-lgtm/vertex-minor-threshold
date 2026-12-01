@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this supporting verification material, please cite the accompanying paper and the exact companion commit."
+title: "Two-point concentration for edgeless vertex-minors of random graphs: verification companion"
+type: software
+authors:
+  - family-names: Tripodo
+    given-names: John
+    orcid: "https://orcid.org/0009-0006-9180-4953"
+license: Apache-2.0

@@ -1,0 +1,6 @@
+n=1: 2 maximal singular subspaces; orthogonal one-kernel and pair laws exact (8 cells)
+n=2: 6 maximal singular subspaces; orthogonal one-kernel and pair laws exact (27 cells)
+n=3: 30 maximal singular subspaces; orthogonal one-kernel and pair laws exact (64 cells)
+n=4: 270 maximal singular subspaces; orthogonal one-kernel and pair laws exact (125 cells)
+n=5: 4590 maximal singular subspaces; orthogonal one-kernel and pair laws exact (216 cells)
+n=6: 151470 maximal singular subspaces; orthogonal one-kernel and pair laws exact (343 cells)

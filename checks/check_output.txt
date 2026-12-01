@@ -1,0 +1,15 @@
+n=2: #Lagrangians=15 = T_n OK
+  DP eigenvalues [np.int64(6), np.int64(1), np.int64(-3)] predicted theta_j [6, 1, -3]
+  Var F (uniform L) = 0.2400 <= 0.6000; Var F|E = 0.2500 <= 3
+  pair formula (6) exact for all h,k; exact-k joint <= J_h and conditioned <= 3 J_h: OK
+  first moment E X_P = B(n,k)p_k: OK
+n=3: #Lagrangians=135 = T_n OK
+  DP eigenvalues [np.int64(14), np.int64(5), np.int64(-1), np.int64(-7)] predicted theta_j [14, 5, -1, -7]
+  Var F (uniform L) = 0.1600 <= 0.7778; Var F|E = 0.1094 <= 3
+  pair formula (6) exact for all h,k; exact-k joint <= J_h and conditioned <= 3 J_h: OK
+  first moment E X_P = B(n,k)p_k: OK
+n=4: #Lagrangians=2295 = T_n OK
+  DP eigenvalues [np.int64(30), np.int64(13), np.int64(3), np.int64(-5), np.int64(-15)] predicted theta_j [30, 13, 3, -5, -15]
+  Var F (uniform L) = 0.3164 <= 0.8824; Var F|E = 0.2791 <= 3
+  pair formula (6) exact for all h,k; exact-k joint <= J_h and conditioned <= 3 J_h: OK
+  first moment E X_P = B(n,k)p_k: OK
